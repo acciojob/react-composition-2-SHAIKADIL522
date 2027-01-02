@@ -1,1 +1,17 @@
 
+.model-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.model-content {
+  min-width: 280px;
+  padding: 24px;
+  border-radius: 8px;
+  background: #fff;
+  color: #000;
+}
